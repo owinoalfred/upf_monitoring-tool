@@ -41,7 +41,6 @@ frontend/yarn-debug.log*
 frontend/yarn-error.log*
 frontend/.pnp*
 frontend/.pnp.js
-
 # Explicit backend matches
 backend/__pycache__/
 backend/*/__pycache__/
@@ -53,4 +52,8 @@ backend/venv/*
 */venv/
 /venv/
 */venv/*
+<<<<<<< HEAD
 *venv/*
+=======
+*venv/*
+>>>>>>> build-upf-attendance-system-complete-48031686782008081
