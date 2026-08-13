@@ -41,15 +41,9 @@ frontend/yarn-debug.log*
 frontend/yarn-error.log*
 frontend/.pnp*
 frontend/.pnp.js
+
 # Explicit backend matches
 backend/__pycache__/
 backend/*/__pycache__/
 backend/db.sqlite3
 backend/.env
-backend/venv
-backend/venv/
-backend/venv/*
-*/venv/
-/venv/
-*/venv/*
-*venv/*
