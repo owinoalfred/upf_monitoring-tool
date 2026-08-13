@@ -56,7 +56,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'upf_project.wsgi'
+WSGI_APPLICATION = 'upf_project.wsgi.application'
 
 DATABASES = {
     'default': {
