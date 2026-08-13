@@ -49,3 +49,8 @@ backend/db.sqlite3
 backend/.env
 backend/venv
 backend/venv/
+backend/venv/*
+*/venv/
+/venv/
+*/venv/*
+*venv/*
