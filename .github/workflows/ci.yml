@@ -1,0 +1,23 @@
+name: UPF Attendance Tracker CI Pipeline
+
+on:
+  push:
+    branches: [ main, dev ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  backend-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses:actions/checkout@v3
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: |
+          pip install -r backend/requirements.txt
+      - name: Run Backend Tests
+        run: |
+          DJANGO_SETTINGS_MODULE=upf_project.settings PYTHONPATH=backend pytest backend/attendance/tests.py backend/attendance/test_concurrency.py
